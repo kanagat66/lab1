@@ -8,6 +8,7 @@
 - view_layer_explanation.txt — Task 3 үшін текст файл
 
 # How to run project (қалай қосылады)
+
 Terminal арқылы react-counter папкасына кіріп:
 
 
